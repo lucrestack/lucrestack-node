@@ -10,15 +10,17 @@ The official Node.js and TypeScript library for the [LucreStack](https://lucrest
 
 Building an AI assistant integration? See [lucrestack/lucrestack-mcp](https://github.com/lucrestack/lucrestack-mcp).
 
-> **Status: 0.1.0 preview.** Not on npm yet. Install it from GitHub as shown below.
+[![npm](https://img.shields.io/npm/v/@lucrestack/node)](https://www.npmjs.com/package/@lucrestack/node)
+
+> **Status: 0.1.0 preview.** The API surface may still change before 1.0.
 
 ## Install
 
 ```bash
-npm install github:lucrestack/lucrestack-node
+npm install @lucrestack/node
 ```
 
-npm builds the package during install. You need a LucreStack **test secret key** from the dashboard (Developer tools, then API management).
+You need a LucreStack **test secret key** from the dashboard (Developer tools, then API management).
 
 ## Usage
 
