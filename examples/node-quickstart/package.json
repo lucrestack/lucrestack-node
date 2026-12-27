@@ -1,0 +1,11 @@
+{
+  "name": "example-node-quickstart",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "@lucrestack/node": "file:../.."
+  }
+}
